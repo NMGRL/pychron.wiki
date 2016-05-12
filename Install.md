@@ -1,4 +1,4 @@
-[install2](../blob/develop/app_utils/install2.sh)
+[install2](../raw/develop/app_utils/install2.sh)
 ```
 #!/usr/bin/env bash
 # This script is used to install pychron
