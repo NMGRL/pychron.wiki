@@ -19,4 +19,13 @@ or
 Menu/View  and select name of pane to make visible
 ```
 
+
+## Github 
+4. Cannot add a repository.
+
+```
+1. Use a Personal access token instead of username/password in Pychron/Preferences/Github
+2. Make sure when setting up the Personal access token that "repo" is a selected scope
+```
+
 ## Data Reduction
