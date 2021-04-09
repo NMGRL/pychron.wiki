@@ -1,1 +1,87 @@
-This is a place holder for the future documentation on how to setup an extraction line 
+# Extraction Line Canvas
+
+This section describes how to construct and modify an extraction line canvas.
+
+Two files are required to define an extraction line canvas.
+
+1.	`setupfiles/canvas2D/canvas.xml Defines the canvas elements`
+2.	`setupfiles/canvas2D/canvas_config.xml Defines globals parameters e.i origin, bgcolor`
+3.	`Optional. setupfiles/canvas2D/alt_canvas.xml Defines globals for the secondary canvas (Canvas displayed as a pane within a window). Useful for defining a smaller font when canvas displayed with Experiment or Spectrometer tasks.`
+
+## Canvas Config
+
+First we need to define what our canvas will look like. We need to make a canvas_config.xml file which contains these important elements.
+```
+<origin> Shift the center of the canvas X,Y.
+<xview> Left bounds, Right bounds.
+<yview> Bottom bounds, Top bounds.
+<color>. default colors for canvas elements.
+<valve_dimension>. Change the default dimensions for the valves.
+```
+```
+<root>
+    <origin> 0,2.5 </origin>
+    <xview> -25,25 </xview>
+    <yview> -22,22 </yview>
+    <color tag="bgcolor"> lightblue </color>
+    <color tag="getter"> green </color>
+    <!-- optional-->
+    <valve_dimension> 4,4 </valve_dimension>
+    <font> arial 12 </font>
+</root>
+```
+The file starts with the standard `<root>` xml tag. All other elements will be children of root. The above snippet shifts the canvas origin up 2.5 units and sets the background color to light blue. The default color for "getter" elements is “green”. The left bounds of the canvas is -25 and the right 25 (width=50 units). The upper and lower bounds are -22 and 22 respectively (height=44 units). Optionally the font used for labels can be set using a font tag and the default size for valves set using `valve_dimension`.
+
+**Note.** Defining the canvas is independent of defining hardware connections. Elements defined here need not have physical representations and in many cases this representation will be a more abstract conceptualization of the line, but (when built correctly) functionally identical.
+
+## Canvas
+
+Now that we’ve established the characteristics & parameters of the canvas we can begin to populate it. The canvas is built using a number of basic components called stages, connections, valves, and objects.
+
+Predefined Objects include:
+
+`'stage', 'laser', 'spectrometer', 'turbo', 'getter', 'tank', 'ionpump', 'gauge', 'rectangle', 'circle_stage', 'circle_laser'`
+
+Let’s construct an example canvas.xml file to see how it works.
+
+The file starts with the standard `<root>` xml tag. All other elements will be children of root. Various graphical elements can be easily added to the canvas. Let’s start with a stage element. Stages are generic areas that connect multiple valves or objects. Physical examples of stages would be a manifold, cross, tee, etc.
+```
+<root>
+    <stage>Bone
+       <translation>10,5</translation>
+       <dimension>5,2</dimension>
+       <color>255,0,0</color>
+    </stage>
+</root>
+```
+The above snippet defines a stage ID named “Bone” that is 5 units wide, 2 units tall and positioned 10 units to the right and 5 units above the center of the canvas. The color of the stage is defined using the color tag and is red in this case- 255,0,0 (R,G,B). By default the name of the stage is rendered but can be disabled using `display_name=" "`.
+```
+<stage display_name=" ">Bone
+```
+Furthermore, you can display a name different from its ID. For example:
+```
+<stage display_name="High Vac">Bone
+```
+Would display 'High Vac' instead of `Bone`, however when connecting stages to valves, objects, and/or other stages, you will always use the ID assigned to the stage and not the display name.
+
+Valves are one of the few interactive elements within the canvas. Besides providing a visual representation of the extraction line, they can be used to exert manual control over the line and show the current state of the valves (open/closed). These include:
+
+`'valve', 'rough_valve', 'manual_valve', 'switch'`
+
+The first two can be tied to remote automation of the physical valves represented in the canvas. `Manual_valve` serves as a digital representation of a manually operated valve. The final object, `switch` is a digital toggle that can be tied to any sort of physical or digital operation containing two states (on/off).
+
+Objects are similar to stages in that you can set their translation, dimension, color, etc., but are unique in that they follow a hierarchy when stage coloring. The canvas in Pychron will perform stage coloring on systems that are interconnected.
+
+<!--
+For example
+
+[COLORING EXAMPLE]
+
+The example above shows two objects, an ion pump and a mass spectrometer. Depending on how the system is connected, either the ion pump or the spectrometer will control the stage coloring.
+The hierarchy for stage coloring is as follows:
+
+turbo/pump > tank > getter > laser > spectrometer > stage
+
+This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. The stage coloring is a helpful tool to quickly assess the connection and vacuum within the preparation system.
+
+-->
