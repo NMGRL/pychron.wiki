@@ -1,5 +1,3 @@
-# Extraction Line Canvas
-
 This section describes how to construct and modify an extraction line canvas.
 
 Two files are required to define an extraction line canvas.
