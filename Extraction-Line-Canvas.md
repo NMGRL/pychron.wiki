@@ -2,9 +2,9 @@ This section describes how to construct and modify an extraction line canvas.
 
 Two files are required to define an extraction line canvas.
 
-1.	`setupfiles/canvas2D/canvas.xml Defines the canvas elements`
-2.	`setupfiles/canvas2D/canvas_config.xml Defines globals parameters e.i origin, bgcolor`
-3.	`Optional. setupfiles/canvas2D/alt_canvas.xml Defines globals for the secondary canvas (Canvas displayed as a pane within a window). Useful for defining a smaller font when canvas displayed with Experiment or Spectrometer tasks.`
+1.	`setupfiles/canvas2D/canvas.xml` Defines the canvas elements
+2.	`setupfiles/canvas2D/canvas_config.xml` Defines globals parameters e.i origin, bgcolor
+3.	`Optional. setupfiles/canvas2D/alt_canvas.xml` Defines globals for the secondary canvas (Canvas displayed as a pane within a window). Useful for defining a smaller font when canvas displayed with Experiment or Spectrometer tasks.
 
 ## Canvas Config
 
