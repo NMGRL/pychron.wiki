@@ -80,6 +80,6 @@ The hierarchy for stage coloring is as follows:
 
 turbo/pump > tank > getter > laser > spectrometer > stage
 
-This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. The stage coloring is a helpful tool to quickly assess the connection and vacuum within the preparation system.
+This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system.
 
 -->
