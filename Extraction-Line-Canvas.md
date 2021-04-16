@@ -71,14 +71,45 @@ The first two can be tied to remote automation of the physical valves represente
 Objects are similar to stages in that you can set their translation, dimension, color, etc., but are unique in that they follow a hierarchy when stage coloring. The canvas in Pychron will perform stage coloring on systems that are interconnected.
 
 ### Connections & Stage Coloring
+Once you begun to populate the canvas with objects and valves you can begin to connect them together. Here is an example showing a mass spec, ion pump, and a valve between them.
+
+```
+<root>
+
+    <spectrometer>HelixMC
+        <color>85,110,180</color>
+        <translation>24,30</translation>
+        <dimension>20,7</dimension>
+    </spectrometer>
+    <ionpump>MSIon
+        <color>94,155,196</color>
+        <translation>39,20</translation>
+        <dimension>5,8</dimension>
+    </ionpump>
+    <valve>A
+        <translation>33,21</translation>
+        <dimension>4,4</dimension>
+    </valve>
+
+    <vconnection>
+        <start>A</start>
+        <end>HelixMC</end>
+    </vconnection>
+    <hconnection>
+        <start>A</start>
+        <end>MSIon</end>
+    </hconnection>
+
+</root>
+```
+This will render the following on the canvas.
 
 <image>
 
-The example above shows two objects, an ion pump and a mass spectrometer. Depending on how the system is connected, either the ion pump or the spectrometer will control the stage coloring.
+Depending on how the system is connected, either the ion pump or the spectrometer will control the stage coloring.
 
 The hierarchy for stage coloring is as follows:
 
 `turbo/pump > tank > getter > laser > spectrometer > stage`
 
 This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system.
-
