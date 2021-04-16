@@ -102,10 +102,11 @@ Once populated you can begin to connect all the objects and valves together. Her
 
 </root>
 ```
+<!--
 This will render the following on the canvas.
 
-<image>
-
+<place holder image>
+-->
 Depending on how the system is setup (valve A open/closed), either the ion pump or the spectrometer will take priority for stage coloring.
 
 The hierarchy for stage coloring is as follows:
