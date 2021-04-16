@@ -107,7 +107,7 @@ This will render the following on the canvas.
 
 <place holder image>
 -->
-The two main connection types are horizontal '<hconnection>' and vertical '<vconnection>'. Depending on how the system is setup (valve A open/closed), either the ion pump or the spectrometer will take priority for stage coloring.
+The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. Depending on how the system is setup (valve A open/closed), either the ion pump or the spectrometer will take priority for stage coloring.
 
 The hierarchy for stage coloring is as follows:
 
