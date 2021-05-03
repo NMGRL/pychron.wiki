@@ -70,7 +70,7 @@ The first two can be tied to remote automation of the physical valves represente
 
 Objects are similar to stages in that you can set their translation, dimension, color, etc., but are unique in that they follow a hierarchy when stage coloring. The canvas in Pychron will perform stage coloring on systems that are interconnected.
 
-### Connections & Stage Coloring
+### Connections
 Once populated you can begin to connect all the objects and valves together. Here is an example `canvas.xml` showing a mass spec, ion pump, and a valve between them. Notice the objects `<spectrometer>` and `<ionpump>` instead of the generic `<stage>` tag. This will be relevant for stage coloring.
 
 ```
@@ -107,7 +107,23 @@ This will render the following on the canvas.
 
 <place holder image>
 -->
-The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `<spectrometer>` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to valve `A` would start from the origin of `<spectrometer>` which is offset from the `<valve>`. As a general rule for connections, when going from valves to objects, the `<start>` should be the valve.
+The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `<spectrometer>` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to valve `A` would start from the origin of `<spectrometer>` which is offset from the `<valve>`. As a general rule for connections, when connecting valves & objects, the `<start>` should be the valve.
+
+There also exists an `<elbow>` connection and uses the same format as `<connection>`:
+```
+<elbow>
+     <start>Valve</start>
+     <end>Object</end>
+<elbow>
+```
+
+Sometimes a `<connection>` will require an offset to graphically line up the connection itself. This would be included in the `<start>` or `<end>` object as:
+```
+<hconnection>
+     <start offset="0,1">Object</start>
+     <end>Object</end>
+</hconnection>
+```
 
 ### Stage Coloring
 The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system. Default coloring for stages can be defined in the `canvas_config.xml` or per object in the `canvas.xml`. Below is picture of what the above example canvas would look like. The line is shown in two states, with either valve A open or closed. Depending on connection, either the ion pump or the spectrometer will take priority for stage coloring.
