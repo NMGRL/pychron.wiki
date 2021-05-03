@@ -22,7 +22,7 @@ First we need to define what our canvas will look like. We need to make a canvas
     <xview> -25,25 </xview>
     <yview> -22,22 </yview>
     <color tag="bgcolor"> lightblue </color>
-    <color tag="getter"> green </color>
+    <color tag="getter"> 0,215,70 </color>
     <!-- optional-->
     <valve_dimension> 4,4 </valve_dimension>
     <font> arial 12 </font>
@@ -71,7 +71,7 @@ The first two can be tied to remote automation of the physical valves represente
 Objects are similar to stages in that you can set their translation, dimension, color, etc., but are unique in that they follow a hierarchy when stage coloring (see further below).
 
 ### Connections
-Once you begin populating the canvas you can begin to connect objects and valves together. Here is an example `canvas.xml` showing a mass spec, ion pump, and a valve between them. Notice the objects `<spectrometer>` and `<ionpump>` instead of the generic `<stage>` tag. This will be relevant for stage coloring.
+Once you begin populating the canvas you can begin to connect objects and valves together. Here is an example `canvas.xml` showing a mass spec, ion pump, and a valve between them. Note the objects `<spectrometer>` and `<ionpump>` instead of the generic `<stage>` tag. This will be relevant for stage coloring.
 
 ```
 <root>
@@ -107,7 +107,7 @@ This will render the following on the canvas.
 
 ![Example canvas](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/example_canvas_01.jpg)
 
-The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `<spectrometer>` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to valve `A` would start from the origin of `<spectrometer>` which is offset from the `<valve>`. As a general rule for connections, when connecting valves & objects, the `<start>` should be the valve.
+The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `<spectrometer>` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to valve `A` would start from the origin of `<spectrometer>` which is offset from the `<valve>`. As a general rule, when connecting valves & objects, the `<start>` should be the valve.
 
 There also exists an `<elbow>` connection and uses the same format as `<connection>`:
 ```
@@ -126,7 +126,7 @@ Sometimes a `<connection>` will require an offset to graphically line up the con
 ```
 
 ### Stage Coloring
-The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system. Default coloring for stages can be defined in the `canvas_config.xml` or per object in the `canvas.xml`. Below is picture of what the above example canvas would look like. The line is shown in two states, with either valve A open or closed. Depending on connection, either the ion pump or the spectrometer will take priority for stage coloring.
+The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system. Default coloring for stages can be defined in the `canvas_config.xml` or per object in the `canvas.xml`. The line is shown in two states, with either valve A open or closed. Depending on connection, either the ion pump or the spectrometer will take priority for stage coloring.
 
 ![Stage coloring example.](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/stage_colouring.jpg)
 
@@ -134,7 +134,7 @@ The hierarchy for stage coloring is as follows:
 
 `turbo/pump > tank > getter > laser > spectrometer > stage`
 
-This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. 
+This means  the stage coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. 
 
 <!--
 Comments
