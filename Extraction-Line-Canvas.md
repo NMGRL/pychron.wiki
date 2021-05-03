@@ -117,7 +117,7 @@ There also exists an `<elbow>` connection and uses the same format as `<connecti
 <elbow>
 ```
 
-Sometimes a `<connection>` will require an offset to graphically line up the connection itself. This would be included in the `<start>` or `<end>` object as:
+Sometimes a `<connection>` will require an offset to graphically line up the connection itself, and is more often encountered when connecting two stages of different dimensions. This would be included in the `<start>` or `<end>` object as:
 ```
 <hconnection>
      <start offset="0,1">Object</start>
