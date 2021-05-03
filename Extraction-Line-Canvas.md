@@ -107,7 +107,7 @@ This will render the following on the canvas.
 
 <place holder image>
 -->
-The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `HelixMC` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to `A` object would start from the origin of `<spectrometer>` which is offset from the valve. As a general rule for connections, when going from valves to objects, the `<start>` should be the valve.
+The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `<spectrometer>` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to valve `A` would start from the origin of `<spectrometer>` which is offset from the `<valve>`. As a general rule for connections, when going from valves to objects, the `<start>` should be the valve.
 
 ### Stage Coloring
 Depending on how the system is setup (valve A open/closed), either the ion pump or the spectrometer will take priority for stage coloring.
