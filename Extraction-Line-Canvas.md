@@ -107,7 +107,12 @@ This will render the following on the canvas.
 
 <place holder image>
 -->
-The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. Depending on how the system is setup (valve A open/closed), either the ion pump or the spectrometer will take priority for stage coloring.
+The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `HelixMC` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to `A` object would start from the origin of `<spectrometer>` which is offset from the valve. As a general rule for connections, when going from valves to objects, the `<start>` should be the valve.
+
+### Stage Coloring
+Depending on how the system is setup (valve A open/closed), either the ion pump or the spectrometer will take priority for stage coloring.
+
+![Stage coloring example.](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/stage_colouring.jpg)
 
 The hierarchy for stage coloring is as follows:
 
@@ -115,4 +120,3 @@ The hierarchy for stage coloring is as follows:
 
 This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system.
 
-![Stage coloring example.](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/stage_colouring.jpg)
