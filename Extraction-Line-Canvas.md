@@ -66,12 +66,12 @@ Valves are one of the few interactive elements within the canvas. Besides provid
 
 `'valve', 'rough_valve', 'manual_valve', 'switch'`
 
-The first two can be tied to remote automation of the physical valves represented in the canvas. `Manual_valve` serves as a digital representation of a manually operated valve. The final object, `switch` is a digital toggle that can be tied to any sort of physical or digital operation containing two states (on/off).
+The first two can be tied to remote automation of the physical valves represented in the canvas. `Manual_valve` serves as a digital representation of a manually operated valve. The final object, `switch` is a digital toggle that can be tied to any sort of physical or digital binary operation.
 
-Objects are similar to stages in that you can set their translation, dimension, color, etc., but are unique in that they follow a hierarchy when stage coloring. The canvas in Pychron will perform stage coloring on systems that are interconnected.
+Objects are similar to stages in that you can set their translation, dimension, color, etc., but are unique in that they follow a hierarchy when stage coloring (see further below).
 
 ### Connections
-Once populated you can begin to connect all the objects and valves together. Here is an example `canvas.xml` showing a mass spec, ion pump, and a valve between them. Notice the objects `<spectrometer>` and `<ionpump>` instead of the generic `<stage>` tag. This will be relevant for stage coloring.
+Once you begin populating the canvas you can begin to connect objects and valves together. Here is an example `canvas.xml` showing a mass spec, ion pump, and a valve between them. Notice the objects `<spectrometer>` and `<ionpump>` instead of the generic `<stage>` tag. This will be relevant for stage coloring.
 
 ```
 <root>
@@ -102,11 +102,11 @@ Once populated you can begin to connect all the objects and valves together. Her
 
 </root>
 ```
-<!--
+
 This will render the following on the canvas.
 
-<place holder image>
--->
+![Example canvas](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/example_canvas_01.jpg)
+
 The two main connection types are horizontal `<hconnection>` and vertical `<vconnection>`. The choice for the `<start>` & `<end>` object will entirely depend on what you're connecting. Notice in the above example, the `<start>` connection to the `<spectrometer>` is valve `A` each time. If done in reverse, the connection from `<spectrometer>` to valve `A` would start from the origin of `<spectrometer>` which is offset from the `<valve>`. As a general rule for connections, when connecting valves & objects, the `<start>` should be the valve.
 
 There also exists an `<elbow>` connection and uses the same format as `<connection>`:
@@ -136,3 +136,6 @@ The hierarchy for stage coloring is as follows:
 
 This means  the coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. 
 
+<!--
+Comments
+-->
