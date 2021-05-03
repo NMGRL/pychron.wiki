@@ -126,7 +126,7 @@ Sometimes a `<connection>` will require an offset to graphically line up the con
 ```
 
 ### Stage Coloring
-The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system. Default coloring for stages can be defined in the `canvas_config.xml` or per object in the `canvas.xml`. The line is shown in two states, with either valve A open or closed. Depending on connection, either the ion pump or the spectrometer will take priority for stage coloring.
+The stage coloring is a helpful tool to quickly assess the status of connections and shared vacuum within the preparation system and is based on the color of the `<object>`. Default coloring for stages can be defined in the `canvas_config.xml` or per object in the `canvas.xml`. Below is an example of the line shown in two states, with either valve A open or closed. Depending on the connection, either the ion pump or the spectrometer will take priority for stage coloring.
 
 ![Stage coloring example.](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/stage_colouring.jpg)
 
