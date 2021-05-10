@@ -12,9 +12,9 @@ Most scientific equipment (past and present) is usually outfitted with an RS-232
 
 More recent equipment is outfitted with USB, and although easy to plug in and natively communicate with, users may find themselves quickly running out of USB ports (even with additional hubs) or more commonly physically limited by cable length (requiring a signal repeater). 
 
-The optimal choice for hardware communication these days has become the ethernet connection. These have slowly become adopted into just about every piece of modern hardware (temperature controllers, residual gas analyzers, etc). Network switching equipment removes any physical limitations and places all hardware on a closed network. This has multiple advantages:
+The optimal choice for hardware communication these days is the ethernet connection. These have slowly become adopted into just about every piece of modern scientific equipment (temperature controllers, residual gas analyzers, etc). Network switching equipment removes any physical limitations and places all hardware on a closed network. This has multiple advantages:
 
-1. IT departments and/or internal policies often prohibit the internet connectivity of equipment (and most often lack the enterprise level security to ensure a secure connection on any wifi network), allowing the central computer to access both the internet and the closed equipment network.
+1. IT departments and/or internal policies often prohibit internet connectivity of equipment (and most often lack the enterprise level security to ensure a secure connection on any wireless network), allowing the central computer to access both the internet and the closed equipment network.
 2. Makes available the connected equipment to any other computer or hardware also on the closed network. This can allow for direct connection between hardware without placing any load on the operators computer.
 3. Integrating new equipment is fast and easy.
 
