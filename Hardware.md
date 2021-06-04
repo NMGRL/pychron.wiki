@@ -22,4 +22,8 @@ and lastly,
 
 **Ethernet communication is very straight forward and easy to configure.**
 
+If hardware cannot be configured with a built in ethernet, the best solution would be a USB extender over ethernet. Traditional USB extenders are cumbersome and you may still find yourself limited by their range. Port forwarding serial servers are very expensive and often overkill for typical lab applications. A cheap USB-ethernet extender is the most cost effective and practical solution. This has been tested and does work with devices that use the USB form factor yet send and register as standard COM ports.
+
+`[Device] - {USB | Ethernet Adapter} - [Ethernet Cable] - {Ethernet | USB Adapter} - Computer`
+
 -->
