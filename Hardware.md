@@ -14,15 +14,15 @@ More recent equipment is outfitted with USB, and although easy to plug in and na
 
 The optimal choice for hardware communication these days is the ethernet connection. These have slowly become adopted into just about every piece of modern scientific equipment (temperature controllers, residual gas analyzers, etc). Network switching equipment removes any physical limitations and places all hardware on a closed network. This has multiple advantages:
 
-1. IT departments and/or internal policies often prohibit internet connectivity of equipment (and most often lack the enterprise level security to ensure a secure connection on any wireless network), allowing the central computer to access both the internet and the closed equipment network.
+1. IT departments and/or internal policies often prohibit internet connectivity of equipment (and most often lack the enterprise level security to ensure a secure connection on wireless networks), allowing the central computer to access both the internet and the closed equipment network.
 2. Makes available the connected equipment to any other computer or hardware also on the closed network. This can allow for direct connection between hardware without placing any load on the operators computer.
 3. Integrating new equipment is fast and easy.
 
 and lastly,
 
-**Ethernet communication is very straight forward and easy to configure.**
+**Ethernet communication is straight forward and easy to configure.**
 
-If hardware cannot be configured with a built in ethernet, the best solution would be a USB extender over ethernet. Traditional USB extenders are cumbersome and you may still find yourself limited by their range. Port forwarding serial servers are very expensive and often overkill for typical lab applications. A cheap USB-ethernet extender is the most cost effective and practical solution. This has been tested and does work with devices that use the USB form factor yet send and register as standard COM ports.
+If hardware cannot be configured with a built in ethernet module, the best solution would be a USB extender over ethernet. Typical USB extenders are cumbersome and you may still find yourself limited by their range. Port forwarding serial servers are very expensive and often overkill for typical lab applications, and virtual port forwarding solutions are not always 100% reliable. A cheap USB-ethernet extender is the most cost effective and practical solution. This has been tested and does work with devices that use the USB form factor yet send and register as standard COM ports on computers.
 
 `[Device] - {USB | Ethernet Adapter} - [Ethernet Cable] - {Ethernet | USB Adapter} - Computer`
 
