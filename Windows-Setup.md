@@ -6,6 +6,8 @@
 5. **git push**
 6.  A window should pop up asking for your username. Enter your PAT
 7. Leave password blank
-8.  check the status of the repository after push to check everything worked **git status**
+8.  check the status of the repository after push to check everything worked
+   
+    **git status**
 9. If this worked pushing via pychron's Repository window should work
 
