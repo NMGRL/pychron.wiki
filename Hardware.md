@@ -1,6 +1,5 @@
 This page contains hardware recommendations for the operation & control of noble gas (NG) preparation systems and their accessories.
 
-<!--
 # Prep Line System Control
 Although there exist some prebuilt vacuum sample preparation systems, with NG labs being so specialized the reality is most labs are building their own. NG labs will often utilize the same principles (cryogenics, heaters/ovens, valve actuation, process automation, etc), how they control these systems has largely been up to the operators and available technology. As electronics become cheaper and more compact, more options have begun to open up. Thanks to pythons vast library, Pychron is able to communicate and control just about any piece of hardware.
 
@@ -25,5 +24,3 @@ and lastly,
 If hardware cannot be configured with a built in ethernet module, the best solution would be a USB extender over ethernet. Typical USB extenders are cumbersome and you may still find yourself limited by their range. Port forwarding serial servers are very expensive and often overkill for typical lab applications, and virtual port forwarding solutions are not always 100% reliable. A cheap USB-ethernet extender is the most cost effective and practical solution. This has been tested and does work with devices that use the USB form factor yet send and register as standard COM ports on computers.
 
 `[Device] - {USB | Ethernet Adapter} - [Ethernet Cable] - {Ethernet | USB Adapter} - Computer`
-
--->
