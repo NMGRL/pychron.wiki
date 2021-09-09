@@ -132,7 +132,7 @@ The stage coloring is a helpful tool to quickly assess the status of connections
 
 The hierarchy for stage coloring is as follows:
 
-`turbo/pump > tank > getter > laser > spectrometer > stage`
+`turbo > laser|pipette > tank > spectrometer > getter > stage`
 
 This means  the stage coloring for a turbo will take priority over the coloring for a tank, which will take priority over a getter, etc. 
 
