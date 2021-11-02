@@ -1,2 +1,23 @@
+Pychron accepts written instructions in a variant of Python called PyScript. You can use all of pythons familiar syntax and semantics when creating procedures, in addition to commands specific to Pychron.
+
+## Procedures
+A procedure is a stand alone script of instructions for Pychron to interpret. Examples include: actuating a series of valves, changing cryostat setpoints, reading gauges, etc. Just about any functionality is able to be executed via procedures (apart from spectrometer controls). They are a very useful tool for testing procedures or preparing the line for a specific setup.
+
+> def main():
+>     info('Test Procedure')
+>     set_cryo(120, device_name='Chilly', block=2)
+>     close('V10')
+>     close('V11')
+>     open('V13')
+>     sleep(3)
+>     
+>     info('Filling Pipette')
+>     open('V5')
+>     info('Equilibrating | 2 minute')
+>     sleep(120)
+>     pressure = store_manometer_pressure()
+>     info('Baraton pressure={}'.format(pressure))
+>     close('V5')
+
+
 <!---
-Pychron accepts written instructions in a variant of Python called PyScript. You can use all of pythons familiar syntax and semantics 
