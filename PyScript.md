@@ -10,7 +10,6 @@ A procedure is a stand alone script of instructions for Pychron to interpret. Ex
 >     close('V11')
 >     open('V13')
 >     sleep(3)
->     
 >     info('Filling Pipette')
 >     open('V5')
 >     info('Equilibrating | 2 minute')
