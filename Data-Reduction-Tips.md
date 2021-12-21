@@ -24,4 +24,4 @@ b<10
 ```
 
 
-![Fit Isotope Regression Options](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/images/trunc_iso.png)
+![Fit Isotope Regression Options](https://raw.githubusercontent.com/NMGRL/pychron/wiki/wiki/images/iso_trunc.png)
