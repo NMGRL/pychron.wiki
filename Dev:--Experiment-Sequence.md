@@ -1,6 +1,7 @@
 ## Initiation
-1. User starts the experiment
-2. `ExperimentRecovery` detects a saved experiment checkpoint and starts the experiment
+1. Experiment is launched
+   1. User starts the experiment
+   2. `ExperimentRecovery` detects a saved experiment checkpoint and starts the experiment
 3. `ExperimentExecutor.execute` fires
 4. `ExperimentExecutor._pre_execute_check` fires 
    1. check for persistence
@@ -17,10 +18,12 @@
    12. check pyscript runner
    13. check for locked valves (requires human interaction)
    14. set preceding blank (requires human interaction)
-5. If pre_execute_check successful continue
+5. If `pre_execute_check` successful then continue
 6. reset `ExperimentExecutor`
 7. Span and start the execution thread `ExperimentExecutor._execute`
    
 ## Execution
 1. Check the `ExperimentScheduler` for delayed start (This needs checking it seems redundant)
 2. do `delay_before_analyses`
+3. For each `experiment_queue` 
+   1. check experiment is alive `ExperimentExecutor.is_alive()`
