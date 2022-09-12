@@ -1,6 +1,9 @@
 # Location
 put your tray map text files in `Pychron/data/.dvc/MetaData/load_holders`
 
+# Database
+You also need to add the name of your new tray map to the `LoadHolderTbl` table in your Pychron database
+
 
 # Format
 first line of the load map text file is `shape, dimension`  where `dimension` is the  "radius" when `shape = "circle"`
