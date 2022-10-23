@@ -4,7 +4,7 @@ For instructions on how to install see the [install](install) page.
 
 The main documentation is available at [ReadTheDocs.org](http://pychron.readthedocs.io/en/latest/)
 
-> **Warning**
+> :warning:
 > Pychron is in constant development. The documentation tends to lag behind the actual code. Please use the [Discussion Board](https://github.com/NMGRL/pychron/discussions) for specific questions
 
 
