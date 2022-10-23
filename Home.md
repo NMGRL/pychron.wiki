@@ -3,3 +3,23 @@ Welcome to the pychron wiki!
 For instructions on how to install see the [install](install) page.
 
 The main documentation is available at [ReadTheDocs.org](http://pychron.readthedocs.io/en/latest/)
+
+> **Warning**
+> Pychron is in constant development. The documentation tends to lag behind the actual code. Please use the [Discussion Board](https://github.com/NMGRL/pychron/discussions) for specific questions
+
+
+# General
+* [FAQ](faq)
+* [Crash on Startup](Crash-on-startup)
+* [Windows Setup](windows-setup)
+* [Hardware](hardware)
+* [Extraction Line Canvas](Extraction-Line-Canvas)
+
+# Data Reduction
+* [Connecting to Data](Connecting-to-Data)
+* [Data Reduction Tips](Data-Reduction-Tips)
+* [Using a PZ file](Using-a-.pz-file)
+* [Detector Calibration](detector-calibration)
+
+# Data Collection
+* [Pyscripts](pyscripts)
