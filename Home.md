@@ -21,6 +21,7 @@ The main documentation is available at [ReadTheDocs.org](http://pychron.readthed
 * [Data Reduction Tips](Data-Reduction-Tips)
 * [Using a PZ file](Using-a-.pz-file)
 * [Detector Calibration](detector-calibration)
+* [CSV Data](csv-data)
 
 # Data Collection
 * [Pyscripts](pyscripts)
