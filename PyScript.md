@@ -57,7 +57,7 @@ def load_air_shot():
 ```
 
 
-**ATTENTION**  Are very useful attribute accessible in an extraction pyscript is `analysis_type`. This can be used to make one extraction script for both `blank` and `sample` analyses.
+**ATTENTION**  A very useful attribute accessible in an extraction pyscript is `analysis_type`. This can be used to make one extraction script for both `blank` and `sample` analyses.
 
 
 ```
