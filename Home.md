@@ -14,6 +14,7 @@ The main documentation is available at [ReadTheDocs.org](http://pychron.readthed
 * [Windows Setup](windows-setup)
 * [Hardware](hardware)
 * [Extraction Line Canvas](Extraction-Line-Canvas)
+* [Valves/Switches](Valves)
 * [Tray maps](Load-Tray-Maps)
 
 # Data Reduction
