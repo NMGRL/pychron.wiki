@@ -89,3 +89,33 @@ def main():
     sleep(10)
     stop_cryo_recorder() ### stop recording
 ```
+
+You can retrieve the cryo temp with `get_cryo_temp`. This leads to the possibility of writing your own `is_at_setpoint` function
+
+```python
+
+def main():
+    setpoint = 50
+    set_cryo(setpoint, block=False)
+    sleep(120)
+    is_at_setpoint(setpoint)
+
+    # do some stuff
+    open('V1')
+    sleep(5)
+    close('V1')
+  
+    setpoint=15
+    set_cryo(setpoint, block=False)
+    sleep(120)
+    is_at_setpoint(setpoint)
+
+
+def is_at_setpoint(st, tol=1, delay=5):
+   while 1:
+       current_temp = get_cryo_temp()
+       if abs(current_temp-st)<=tol:
+           break
+       sleep(delay)
+   info(f'{setpoint} reached')
+```
