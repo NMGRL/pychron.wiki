@@ -45,3 +45,15 @@ You can interlock one valve to another using the `interlock` parameter
     name: switch_controller_Agilent1
     address: '302'
 ```
+
+
+## Pipettes
+pipette tracking 
+
+
+```yaml
+- name: AirStandard
+  kind: pipette
+  inner: SV1
+  outer: SV2
+```
