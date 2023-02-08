@@ -10,6 +10,7 @@ The main documentation is available at [ReadTheDocs.org](http://pychron.readthed
 
 # General
 * [FAQ](faq)
+* [Pane Management](Pane-Management)
 * [Crash on Startup](Crash-on-startup)
 * [Windows Setup](windows-setup)
 * [Hardware](hardware)
