@@ -21,7 +21,10 @@ Menu/View  and select name of pane to make visible
 
 4. I closed a pane by accident. How to I get it back?
 
-See 3. and [Pane Management](Pane-Management)
+```
+See 3.
+```
+⚠️ [Pane Management](Pane-Management)
 
 ## Github 
 4. Cannot add a repository.
