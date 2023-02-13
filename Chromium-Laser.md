@@ -10,7 +10,7 @@
 <host>192.168.40.39</host>
 ```
 
-## `initialization.xml`
+## `setupfiles/initialization.xml`
 
 ```xml
 <hardware>
@@ -33,7 +33,7 @@
 ```
 
 
-## startup_tests.yml
+## `setupfiles/startup_tests.yml`
 
 ```yaml
 - plugin: ChromiumCO2
@@ -42,4 +42,16 @@
 ```
 
 
-## 
+##  `setupfiles/chromium/stage.cfg`
+
+```cfg
+[General
+[Axes Limits]
+x=0,50
+y=0,50
+z=0,50
+[Signs]
+x=1
+y=1
+z=1
+```
