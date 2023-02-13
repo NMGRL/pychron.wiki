@@ -22,6 +22,7 @@
   <communications>
     <host></host>
     <port>1234</port>
+    <kind>TCP</kind>
     <use_end>True</use_end>
   </communications>
   <mode>client</mode>
@@ -30,3 +31,15 @@
 ...
 </hardware>
 ```
+
+
+## startup_tests.yml
+
+```yaml
+- plugin: ChromiumCO2
+  tests:
+     - test_communication
+```
+
+
+## 
