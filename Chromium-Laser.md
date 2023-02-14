@@ -20,7 +20,7 @@
   <manager enabled="true">stage_manager</manager>
   <klass>ChromiumCO2Manager</klass>
   <communications>
-    <host></host>
+    <host>192.168.40.39</host>
     <port>1234</port>
     <kind>TCP</kind>
     <use_end>True</use_end>
