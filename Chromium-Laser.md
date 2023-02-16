@@ -23,7 +23,8 @@
     <host>192.168.40.39</host>
     <port>1234</port>
     <kind>TCP</kind>
-    <use_end>True</use_end>
+    <timeout>4</timeout>
+    <use_end>true</use_end>
   </communications>
   <mode>client</mode>
 </plugin> 
@@ -34,7 +35,7 @@
 
 
 ## `setupfiles/startup_tests.yml`
-
+⚠️ Chromium startup tests currently always failing. DO NOT ENABLE Chromium startup tests
 ```yaml
 - plugin: ChromiumCO2
   tests:
