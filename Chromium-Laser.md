@@ -55,3 +55,26 @@ x=1
 y=1
 z=1
 ```
+
+## Run a Chromium Scan via an Extraction PyScript
+
+To run a Chromium Scan via an Extraction PyScript you only need to specify the scan number as the analysis position. This is done in the experiment editor by setting the `Position` to `s<scan_id>` e.g. `s1` or `s2`, etc. To extract multiple scans as a single analysis you can use `s1,s2,s3`
+
+The extraction script works by first moving to the `position` for the active analysis, then `
+
+```python
+def main():
+    # do everything to get ready for extraction of gas
+   
+    # do extraction of gas 
+    for pi in positions:
+        move_to_position(pi)
+        warmup(block=True)
+        extract()
+    
+    # cleanup gas
+    sleep(cleanup)
+    
+    # get gas staged behind inlet.  
+    # equilibration of gas is handled by the measurement script
+```
