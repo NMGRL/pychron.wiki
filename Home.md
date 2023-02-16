@@ -26,6 +26,6 @@ The main documentation is available at [ReadTheDocs.org](http://pychron.readthed
 * [CSV Data](csv-data)
 
 # Data Collection
-* [Pyscripts](pyscripts)
+* [Pyscripts](PyScript)
 * [Cryo](Using-a-CryoStat)
 * [Chromium Laser](Chromium-Laser)
