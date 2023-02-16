@@ -74,7 +74,22 @@ def main():
     sleep(cleanup)
 
 ```
+
+> ❗Very useful attributes accessible in an extraction pyscript are `position`, `extract_value`, `duration` and `cleanup`. All of these values are set for each run in the Experiment Editor
+
+```
+def main():
+    for pi in positions:
+        move_to_position(pi)
+        extract(extract_value, duration)
+    sleep(cleanup)
+```
+
+> ⚠️ `position` is always a list even if only one value is specified in the experiment.  
+
 ### Measurement
+
+
 
 
 <!---
