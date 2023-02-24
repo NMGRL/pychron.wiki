@@ -66,15 +66,18 @@ def main():
     # do everything to get ready for extraction of gas
    
     begin_interval(duration)  # duration is the same as Extract Duration in the Experiment Editor
+
     # do extraction of gas 
     for pi in position:
-        move_to_position(pi)  # move to the x,y,z position defined in Chromium scan list. pi is the idx in the scan list so if pi==s4, the 
-                              # fourth scan will run
+        move_to_position(pi)  # move to the x,y,z position defined in Chromium scan list. 
+                              # `pi` is the idx in the scan list so if pi==s4
+                              # the fourth scan will run.
+
         warmup(block=True)    # wait for the laser to warm up
+
         extract()             # execute the scan.  Wait until scan complete. 
     
     complete_interval()       # wait for the entire duration to elapse
-
 
     # cleanup gas
     sleep(cleanup)            # cleanup is the same as Cleanup in the Experiment Editor
