@@ -254,6 +254,20 @@ LamontFurnaceControl
 
 ```
 # Available Hardware Drivers
+MCCGPActuator
+==========================
+
+<p>
+
+</p>
+
+<b>Module:</b> pychron.hardware.actuators.mcc_gp_actuator<br>
+<b>Class:</b> MCCGPActuator
+
+```yaml
+
+```
+# Available Hardware Drivers
 MKSController
 ==========================
 
@@ -790,17 +804,18 @@ website: https://watlow.com
 
 ```
 # Available Hardware Drivers
-WiscArGPActuator
+WiscAr CRio based GP Actuator
 ==========================
 
 <p>
-
+Used to communicate with PyValve valves
 </p>
 
 <b>Module:</b> pychron.hardware.actuators.wiscar_actuator<br>
 <b>Class:</b> WiscArGPActuator
 
 ```yaml
+{}
 
 ```
 # Available Hardware Drivers
