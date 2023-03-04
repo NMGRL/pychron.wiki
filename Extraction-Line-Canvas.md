@@ -35,7 +35,7 @@ The file starts with the standard `<root>` xml tag. All other elements will be c
 
 ## Canvas
 
-⚠️ Please note that the `yaml` format is preferred over the `xml` format.  The two formats are functionally equivalent, however some users find the `yaml` format else verbose and easier to read.
+⚠️ Please note that the `yaml` format is preferred over the `xml` format.  The two formats are functionally equivalent, however some users find the `yaml` format less verbose and easier to read.
 
 Now that we’ve established the characteristics & parameters of the canvas we can begin to populate it. The canvas is built using a number of basic components called stages, connections, valves, and objects.
 
