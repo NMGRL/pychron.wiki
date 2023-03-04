@@ -1,8 +1,9 @@
+
 This section describes how to construct and modify an extraction line canvas.
 
 Two files are required to define an extraction line canvas.
 
-1.	`setupfiles/canvas2D/canvas.xml` Defines the canvas elements
+1.	`setupfiles/canvas2D/canvas.xml` Defines the canvas elements. ⚠️ Please note that the `yaml` format is preferred
 2.	`setupfiles/canvas2D/canvas_config.xml` Defines globals parameters e.i origin, bgcolor
 3.	`Optional. setupfiles/canvas2D/alt_canvas.xml` Defines globals for the secondary canvas (Canvas displayed as a pane within a window). Useful for defining a smaller font when canvas displayed with Experiment or Spectrometer tasks.
 
@@ -33,6 +34,8 @@ The file starts with the standard `<root>` xml tag. All other elements will be c
 **Note.** Defining the canvas is independent of defining hardware connections. Elements defined here need not have physical representations and in many cases this representation will be a more abstract conceptualization of the line, but (when built correctly) functionally identical.
 
 ## Canvas
+
+⚠️ Please note that the `yaml` format is preferred over the `xml` format.  The two formats are functionally equivalent, however some users find the `yaml` format else verbose and easier to read.
 
 Now that we’ve established the characteristics & parameters of the canvas we can begin to populate it. The canvas is built using a number of basic components called stages, connections, valves, and objects.
 
