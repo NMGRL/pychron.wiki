@@ -1,7 +1,7 @@
 ### PyScript
 
 ## Procedures
-Any pyscript placed in your `scripts\procedures` directory will be executable from the `Procedures` menu. Procedures are usefully for for learning pyscripts, debugging your valve sequences, and for running convienent valve sequences such as loading an "air" into the mass spectrometer.
+Any pyscript placed in your `scripts\procedures` directory will be executable from the `Procedures` menu. Procedures are usefully for learning pyscripts, debugging your valve sequences, and for running convenient valve sequences such as loading an "air" into the mass spectrometer.
 
 ## Automated Runs
 Automated runs are a collections of 4 pyscripts.  `Automated Runs` are constructed and grouped into `Experiments` using the `Experiment Editor`.  Making experiments is covered in a later section, for now we will focus making the 4 individual pyscripts and understanding each ones role. 
