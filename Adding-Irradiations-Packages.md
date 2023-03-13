@@ -1,5 +1,5 @@
 # Adding an Irradiation/Package
-At its core the irradiation/package feature in pychron is simply a mechanism to group samples. You **MUST** enter samples via Menubar/Entry/Sample first before adding them to a irradiation/package.
+At its core the irradiation/package feature in pychron is simply a mechanism to group samples. You **MUST** enter samples via Menubar/Entry/Sample (see [Sample Entry](Sample-Entry)) first before adding them to a irradiation/package.
 
 ## Outline
 1. Open Package window
