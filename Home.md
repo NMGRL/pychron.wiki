@@ -18,6 +18,10 @@ The main documentation is available at [ReadTheDocs.org](http://pychron.readthed
 * [Valves/Switches](Valves)
 * [Tray maps](Load-Tray-Maps)
 
+# Data Entry
+* [Sample Entry](Sample-Entry)
+* [Irradiation Entry](Adding-Irradiations-Packages)
+
 # Data Reduction
 * [Connecting to Data](Connecting-to-Data)
 * [Data Reduction Tips](Data-Reduction-Tips)
