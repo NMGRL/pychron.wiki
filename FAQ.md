@@ -1,17 +1,17 @@
 # FAQ
 
 ## General
-1. A plugin is not enabled  
+* A plugin is not enabled  
 ```   
 Menu/Help/Edit Initialization
 ```
 
-2. A menu option is not visible. 
+* A menu option is not visible. 
 ```
 Menu/Help/Edit UI
 ```
 
-3. The window layout does not look like I'm used to. A pane is missing?
+* The window layout does not look like I'm used to. A pane is missing?
 
 ``` 
 Menu/Window/Reset Layout  
@@ -19,7 +19,7 @@ or
 Menu/View  and select name of pane to make visible
 ```
 
-4. I closed a pane by accident. How to I get it back?
+* I closed a pane by accident. How to I get it back?
 
 ```
 See 3.
@@ -27,7 +27,7 @@ See 3.
 ⚠️ [Pane Management](Pane-Management)
 
 ## Github 
-4. Cannot add a repository.
+* Cannot add a repository.
 
 ```
 1. Use a Personal access token instead of username/password in Pychron/Preferences/Github
@@ -35,3 +35,19 @@ See 3.
 ```
 
 ## Data Reduction
+
+
+## Laser
+* Laser shuts off by itself, after being on for a long time.
+```
+As a safety mechanism the laser will automatically shut off after a specified timeout duration. 
+This duration defaults to 60 minutes and is set in `setupfiles/monitors/laser_monitor.cfg` 
+```
+
+```ini
+[General]
+max_duration=120 # minutes. automatically shut off laser after 2 hours
+
+```
+
+## Data Collection
