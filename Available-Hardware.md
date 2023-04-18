@@ -254,6 +254,20 @@ LamontFurnaceControl
 
 ```
 # Available Hardware Drivers
+LasconController
+==========================
+
+<p>
+
+</p>
+
+<b>Module:</b> pychron.hardware.lascon_controller<br>
+<b>Class:</b> LasconController
+
+```yaml
+
+```
+# Available Hardware Drivers
 MCCGPActuator
 ==========================
 
