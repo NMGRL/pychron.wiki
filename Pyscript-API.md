@@ -383,17 +383,6 @@ lighting(value=75)
 
 
 
-### <kbd>method</kbd> `load_and_execute_lascon_script`
-
-```python
-load_and_execute_lascon_script(scriptnumber, block=True)
-```
-
-
-
-
-
-
 ### <kbd>method</kbd> `load_pipette`
 
 ```python
