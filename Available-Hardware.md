@@ -240,6 +240,20 @@ HiPace
 
 ```
 # Available Hardware Drivers
+IGC100GaugeController
+==========================
+
+<p>
+
+</p>
+
+<b>Module:</b> pychron.hardware.gauges.igc100_gauge_controller<br>
+<b>Class:</b> IGC100GaugeController
+
+```yaml
+
+```
+# Available Hardware Drivers
 LamontFurnaceControl
 ==========================
 
