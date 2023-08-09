@@ -254,6 +254,20 @@ IGC100GaugeController
 
 ```
 # Available Hardware Drivers
+KinesisMotionController
+==========================
+
+<p>
+
+</p>
+
+<b>Module:</b> pychron.hardware.kinesis.kinesis_controller<br>
+<b>Class:</b> KinesisMotionController
+
+```yaml
+
+```
+# Available Hardware Drivers
 LamontFurnaceControl
 ==========================
 
