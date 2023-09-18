@@ -689,6 +689,20 @@ RemoteCommandServer
 
 ```
 # Available Hardware Drivers
+SI9700Controller
+==========================
+
+<p>
+
+</p>
+
+<b>Module:</b> pychron.hardware.si9700<br>
+<b>Class:</b> SI9700Controller
+
+```yaml
+
+```
+# Available Hardware Drivers
 SPCIonPumpController
 ==========================
 
