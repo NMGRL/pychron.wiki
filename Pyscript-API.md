@@ -901,6 +901,10 @@ Experiment Editor and used when running an Automated Analysis
     Type: str
 
 
+### next_position
+    Type: str
+
+
 ### pattern
     Type: str
 
