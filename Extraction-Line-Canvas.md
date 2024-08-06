@@ -1,8 +1,8 @@
 
-TL;DR
+## TL;DR
 The location of all the items and how they are connected is defined in setupfiles/canvas2d/canvas.yaml.  You can click the "Auto Reload" button in the Extraction Line Window then edit the canvas.yaml text file in a text editor e.g. VSCode.  When the file is saved the canvas in pychron will update automatically.
 
-
+***
 
 This section describes how to construct and modify an extraction line canvas.
 
