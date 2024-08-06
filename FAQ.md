@@ -28,9 +28,8 @@ See 3.
 
 
 * No Toolbars are displaying
-```
+
 [No Toolbars](No-Toolbars)
-```
 
 
 
