@@ -26,6 +26,14 @@ See 3.
 ```
 ⚠️ [Pane Management](Pane-Management)
 
+
+* No Toolbars are displaying
+```
+[No Toolbars](No-Toolbars)
+```
+
+
+
 ## Github 
 * Cannot add a repository.
 
