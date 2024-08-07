@@ -58,3 +58,7 @@ max_duration=120 # minutes. automatically shut off laser after 2 hours
 ```
 
 ## Data Collection
+
+* How do I configure a peak center during automated analysis
+
+[Peak Center Configuration](Peak-Center-Configuration)
