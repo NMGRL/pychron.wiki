@@ -5,8 +5,10 @@ See https://github.com/enthought/pyface/issues/1251 for more details.
 
 The fix is simple but requires editing the pyface source code. 
 
-On windows
-1. navigate to Users\\`user`\\AppData\local\miniconda3\envs\pychron\Lib\site-packages\pyface\ui\qt
+
+1. find to PyFace directory used by pychron
+ * on windows `Users\username\AppData\local\miniconda3\envs\pychron\Lib\site-packages\pyface\ui\qt`
+ * on mac/linux `...envs/pychron/lib/python3.10/site-packages/pyface/ui/qt`
 2. edit the file `appliction_window.py`
 ```@observe("tool_bar_managers.items")
     def _update_tool_bar_managers(self, event):
